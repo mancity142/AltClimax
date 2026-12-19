@@ -1,7 +1,7 @@
 📌 Basic Details
 Team Name: DEVEMPHASIS
 
-Team Members: Antony Rubens,Alan Verghese Mathew,Mohammed Zayan,Haebel Ebby Chirayil 
+Team Members: Antony Rubens,Alan Verghese Mathew, Joel Jiji
 
 Hackathon Track:Generative AI Hackathon for entertainment
 
